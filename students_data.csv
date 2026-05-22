@@ -1,0 +1,11 @@
+StudentID,Gender,Age,StudyHours,Attendance,MathMarks,ScienceMarks,EnglishMarks,FinalResult
+101,Male,18,2,75,45,50,48,Pass
+102,Female,19,5,90,78,82,80,Pass
+103,Male,18,1,60,35,40,38,Fail
+104,Female,20,6,95,88,90,92,Pass
+105,Male,21,3,70,55,60,58,Pass
+106,Female,19,7,98,92,94,96,Pass
+107,Male,18,2,65,40,45,42,Fail
+108,Female,20,5,85,75,78,80,Pass
+109,Male,22,4,80,68,70,72,Pass
+110,Female,19,6,93,85,88,90,Pass
